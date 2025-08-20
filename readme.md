@@ -11,11 +11,12 @@ A simple and visually appealing countdown timer that displays the days, hours, m
 
 ## 📌 Live Demo
 
-🔗 [Click here to view the project](https://yourusername.github.io/repo-name/)
+🔗 [Click here to view the project](https://sumitsharmawb.github.io/05_countdown-timer/)
 
 ---
 
 ## 🖼️ Preview
+
 ![alt text](image.png)
 
 ---
